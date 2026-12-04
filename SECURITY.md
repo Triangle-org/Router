@@ -4,8 +4,8 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.0.x   | :white_check_mark: |
-| < 1.0   | :x:                |
+| 2.x     | :white_check_mark: |
+| 1.x     | :x:                |
 
 ## Reporting a Vulnerability
 
@@ -17,7 +17,7 @@ Instead, please email **security@localzet.com** with:
 - Potential impact
 - Suggested fix (if any)
 
-We will acknowledge receipt within 24 hours and provide an initial response within 48 hours.
+Maintainers will review reports and coordinate a response based on severity and availability. No fixed response time is guaranteed.
 
 ## Security Best Practices
 
