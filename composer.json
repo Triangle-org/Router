@@ -37,7 +37,8 @@
     "phpunit/phpunit": "^10.5"
   },
   "scripts": {
-    "test": "phpunit -c tests/phpunit.xml"
+    "test": "phpunit -c tests/phpunit.xml",
+    "bench": "php bench/router-dispatch.php"
   },
   "config": {
     "platform": {
